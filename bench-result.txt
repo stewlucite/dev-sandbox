@@ -1,0 +1,45 @@
+===CPU===
+Architecture:                            x86_64
+CPU(s):                                  4
+Model name:                              AMD EPYC 7763 64-Core Processor
+Thread(s) per core:                      2
+===MEM===
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.3Gi       367Mi        60Mi        13Gi        13Gi
+Swap:             0B          0B          0B
+===DISK===
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32G   21G  9.0G  70% /
+/dev/loop4       32G   21G  9.0G  70% /workspaces
+===OS===
+Linux codespaces-3b4a20 6.8.0-1073-azure #82~22.04.1-Ubuntu SMP Tue Oct 27 22:13:07 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.3 LTS"
+NAME="Ubuntu"
+===TOOLS===
+openjdk version "17.0.21.1" 2026-11-17 LTS
+v22.24.0
+Python 3.12.16
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+===BENCH single-core python sum 20M===
+2666666466666670000000
+
+real	0m1.503s
+user	0m1.495s
+sys	0m0.005s
+===BENCH 4-core parallel===
+2666666466666670000000
+2666666466666670000000
+2666666466666670000000
+2666666466666670000000
+
+real	0m3.258s
+user	0m10.823s
+sys	0m0.048s
+===DISK IO 1GB write===
+1073741824 bytes (1.1 GB, 1.0 GiB) copied, 3.09527 s, 347 MB/s
+
+real	0m3.097s
+user	0m0.003s
+sys	0m1.079s
+===NET download 50MB===
+188189243 B/s
